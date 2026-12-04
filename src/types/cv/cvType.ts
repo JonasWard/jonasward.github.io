@@ -14,7 +14,7 @@ export type Info = {
 };
 
 /** what is neither in the repo nor on the site, see src/data/cv/privateInfo.ts */
-export type PrivateInfo = { telephone?: string; address?: string; birth?: string };
+export type PrivateInfo = { telephone?: string; address?: string; address2?: string; birth?: string };
 
 export type Education = {
   name: string;
