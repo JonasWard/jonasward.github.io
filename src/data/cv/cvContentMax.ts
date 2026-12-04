@@ -13,15 +13,12 @@ export const CVContent: CVData = {
     firstName: 'Jonas Ward',
     titles: 'IR arch. MAS ETH',
     citizenship: ' Swiss B-permit (EU-citizen), Belgian, Brazilian',
-    placeOfBirth: 'Rio de Janeiro, Brazil',
-    dateOfBirth: '08.12.1991',
-    telephone: '+41 76 232 76 27',
+    location: 'Zürich, Switzerland',
+    withBirth: true,
     email: 'jonas@jonasward.ch',
     website: ['https://jonasward.ch', 'jonasward.ch'],
     github: ['https://github.com/jonasward', 'github.com/jonasward'],
     linkedin: ['https://linkedin.com/in/wardjonas', 'linkedin.com/in/wardjonas'],
-    addressLine1: 'Mühlehalde 11, 8032, Zürich, Switzerland',
-    addressLine2: 'Schoonmeersstraat 29, 9000, Gent, Belgium'
   },
   education: [
     {

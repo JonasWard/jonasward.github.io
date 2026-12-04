@@ -1,5 +1,5 @@
 // the html cv as one string; the printed / pdf version is the same markup with a print stylesheet
-import type { CVData, Education, Experience, ExperienceContent, Info, List, ListContent, Skills } from '../types/cv/cvType';
+import type { CVData, Education, Experience, ExperienceContent, Info, List, ListContent, PrivateInfo, Skills } from '../types/cv/cvType';
 import { attrs, cls, esc } from './html';
 
 // the classes of src/styles/components/cv.css
@@ -49,17 +49,18 @@ const namedList = (data: List) =>
     'NamedListRenderer'
   );
 
-export const renderInfo = (info: Info) =>
+/** `priv` is empty on the site: the birth data, street address and phone only show where the dev server passes them in */
+export const renderInfo = (info: Info, priv: PrivateInfo = {}) =>
   div(
     C.block,
     title('Info', false) +
       text(`${info.firstName}, ${info.name}`) +
       text(info.titles) +
-      (info.placeOfBirth && info.dateOfBirth ? text(`°${info.placeOfBirth}, ${info.dateOfBirth}`) : '') +
+      (info.withBirth && priv.birth ? text(`°${priv.birth}`) : '') +
       text(info.citizenship) +
       dividingSpace('1') +
-      text(info.addressLine1) +
-      text(info.telephone) +
+      text(priv.address ?? info.location) +
+      (priv.telephone ? text(priv.telephone) : '') +
       text(info.email) +
       dividingSpace('2') +
       text(info.website[1], undefined, info.website[0]) +
@@ -130,7 +131,14 @@ export type CVAssets = { profileImage: string; logo: string; printer: string; qr
 /** `route` is the cv's route as printed on paper (`jonasward.ch/#<route>`), `pdfHref` the pre-built pdf of the page */
 export const renderCV = (
   data: CVData,
-  { assets, route, pdfHref, pdfName, createdOn }: { assets: CVAssets; route: string; pdfHref: string; pdfName: string; createdOn: Date },
+  {
+    assets,
+    route,
+    pdfHref,
+    pdfName,
+    createdOn,
+    privateInfo
+  }: { assets: CVAssets; route: string; pdfHref: string; pdfName: string; createdOn: Date; privateInfo?: PrivateInfo },
   customTitle?: string
 ) =>
   `<div class="cv-content"><a class="cv-download" href="${esc(pdfHref)}" download="${esc(pdfName)}"><div class="cv-download-link"><img src="${
@@ -143,7 +151,7 @@ export const renderCV = (
   )}${data.tagline
     .slice(1)
     .map((t) => text(t))
-    .join('')}</div></div></div></div><div id="section 1" class="cv-grid">${renderInfo(data.info)}${renderEducation(
+    .join('')}</div></div></div></div><div id="section 1" class="cv-grid">${renderInfo(data.info, privateInfo)}${renderEducation(
     data.education
   )}${renderSkills(data.skills)}<div>${renderExperience(data.experience)}${space('l', '')}${renderExtraCurricular(
     data.extraCurricular

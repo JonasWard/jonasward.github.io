@@ -1,18 +1,20 @@
 export type Info = {
   name: string;
   firstName: string;
-  placeOfBirth?: string;
   citizenship: string;
+  /** the city: all the public cv says about where, the street address is private */
+  location: string;
+  /** this cv also prints the birth data, when there is any */
+  withBirth?: boolean;
   titles: string;
-  dateOfBirth?: string;
-  telephone: string;
   email: string;
   website: [string, string];
   github: [string, string];
   linkedin: [string, string];
-  addressLine1: string;
-  addressLine2: string;
 };
+
+/** what is neither in the repo nor on the site, see src/data/cv/privateInfo.ts */
+export type PrivateInfo = { telephone?: string; address?: string; birth?: string };
 
 export type Education = {
   name: string;
