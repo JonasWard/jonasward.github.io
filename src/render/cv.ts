@@ -49,7 +49,7 @@ const namedList = (data: List) =>
     'NamedListRenderer'
   );
 
-/** `priv` is empty on the site: the birth data, street addresses and phone only show where the dev server passes them in */
+/** `priv` is empty on the site: the birth data, street address and phone only show where the dev server passes them in */
 export const renderInfo = (info: Info, priv: PrivateInfo = {}) =>
   div(
     C.block,
@@ -60,7 +60,6 @@ export const renderInfo = (info: Info, priv: PrivateInfo = {}) =>
       text(info.citizenship) +
       dividingSpace('1') +
       text(priv.address ?? info.location) +
-      (priv.address2 ? text(priv.address2) : '') +
       (priv.telephone ? text(priv.telephone) : '') +
       text(info.email) +
       dividingSpace('2') +
