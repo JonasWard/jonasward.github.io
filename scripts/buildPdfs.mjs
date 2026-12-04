@@ -4,11 +4,10 @@ import { join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { preview } from 'astro';
 import { chromium } from 'playwright';
+import { printCv } from './cvPdf.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const buildDir = join(root, 'build');
-// number of pages in a pdf buffer
-const pageCount = (pdf) => pdf.toString('latin1').match(/\/Type\s*\/Page(?!s)/g).length;
 const walk = (dir) =>
   readdirSync(dir).flatMap((f) => (statSync(join(dir, f)).isDirectory() ? walk(join(dir, f)) : [join(dir, f)]));
 
@@ -26,13 +25,7 @@ const browser = await chromium.launch();
 try {
   const page = await browser.newPage();
   for (const [route, href] of cvs) {
-    await page.goto(`http://localhost:${server.port}${route}`, { waitUntil: 'networkidle' });
-    await page.evaluate(() => document.fonts.ready);
-    // first print to count the pages, then fill them so the footer lands at the bottom of the last one
-    const pages = pageCount(await page.pdf({ format: 'A4', printBackground: true }));
-    await page.evaluate((n) => document.querySelector('.cv-content').style.setProperty('--cv-pages', n), pages);
-    const pdf = await page.pdf({ path: join(buildDir, href), format: 'A4', printBackground: true });
-    if (pageCount(pdf) !== pages) throw new Error(`${href}: ${pages} pages became ${pageCount(pdf)}`);
+    await printCv(page, `http://localhost:${server.port}${route}`, join(buildDir, href));
     console.log(`pdf: build${href}`);
   }
 } finally {

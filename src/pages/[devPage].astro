@@ -4,6 +4,7 @@ import Base from '../layouts/Base.astro';
 import 'src/styles/pages/motivation-letter.css';
 import logo from 'src/assets/jonasward_logo_elong.png?url';
 import { CVContent } from 'src/data/cv/cvContent';
+import { privateInfo } from 'src/data/cv/privateInfo';
 import { MotivationLetterDefaultContent } from 'src/data/motivation-letter/motivationLetterDefaultContent';
 
 export const getStaticPaths = () => (import.meta.env.DEV ? [{ params: { devPage: 'create-motivation-letter' } }] : []);
@@ -43,8 +44,8 @@ const fields = [
         <div class="ml-sender">
           <div>{info.firstName.split(' ')[0]}, {info.name}</div>
           <div class="cv-space"></div>
-          <div>{info.addressLine1}</div>
-          <div>{info.telephone}</div>
+          <div>{privateInfo.address ?? info.location}</div>
+          {privateInfo.telephone && <div>{privateInfo.telephone}</div>}
           <div>{info.email}</div>
           <a href="https://jonasward.ch/#/cv">jonasward.ch/#/cv</a>
         </div>

@@ -9,6 +9,7 @@
     "build": "astro build && node scripts/buildPdfs.mjs",
     "build:site": "astro build",
     "pdf": "node scripts/buildPdfs.mjs",
+    "pdf:private": "node scripts/privatePdfs.mjs",
     "preview": "astro preview --port 4322",
     "test": "node test/check.mjs"
   },

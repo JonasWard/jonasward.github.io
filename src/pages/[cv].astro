@@ -6,6 +6,7 @@ import { CVContent as compact } from 'src/data/cv/cvContentCompact';
 import { CVContent as max } from 'src/data/cv/cvContentMax';
 import { CVContent as productDesigner } from 'src/data/cv/cvContentProductDesigner';
 import { CVContent as livingLabHil } from 'src/data/cv/cvContentLivingLabHil';
+import { privateInfo } from 'src/data/cv/privateInfo';
 import { renderCV } from 'src/render/cv';
 import profileImage from 'src/assets/pictures/jonas-icon.jpg?url';
 import logo from 'src/assets/jonasward_logo_elong.png?url';
@@ -39,7 +40,8 @@ const pdfName = `Van_den_Bulcke_Jonas${data.cvName}-${createdOn.getFullYear()}-$
       // written by scripts/buildPdfs.mjs after the build
       pdfHref: `/${cv}/${cv}.pdf`,
       pdfName,
-      createdOn
+      createdOn,
+      privateInfo
     })}
   />
 </Base>

@@ -12,14 +12,12 @@ export const CVContent: CVData = {
     name: 'Van den Bulcke',
     firstName: 'Jonas Ward',
     titles: 'IR arch. MAS ETH',
-    citizenship: 'Swiss B-permit (EU-citizen), Belgian, Brazilian',
-    telephone: '+41 76 232 76 27',
+    citizenship: 'Swiss C-permit (EU-citizen), Belgian, Brazilian',
+    location: 'Zürich, Switzerland',
     email: 'jonas@jonasward.ch',
     website: ['https://jonasward.ch', 'jonasward.ch'],
     github: ['https://github.com/jonasward', 'github.com/jonasward'],
     linkedin: ['https://linkedin.com/in/wardjonas', 'linkedin.com/in/wardjonas'],
-    addressLine1: 'Mühlehalde 11, 8032, Zürich, Switzerland',
-    addressLine2: 'Schoonmeersstraat 29, 9000, Gent, Belgium'
   },
   education: [
     {
