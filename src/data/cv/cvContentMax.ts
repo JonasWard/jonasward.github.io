@@ -12,7 +12,7 @@ export const CVContent: CVData = {
     name: 'Van den Bulcke',
     firstName: 'Jonas Ward',
     titles: 'IR arch. MAS ETH',
-    citizenship: ' Swiss B-permit (EU-citizen), Belgian, Brazilian',
+    citizenship: 'Swiss C-permit (EU-citizen), Belgian, Brazilian',
     location: 'Zürich, Switzerland',
     email: 'jonas@jonasward.ch',
     website: ['https://jonasward.ch', 'jonasward.ch'],

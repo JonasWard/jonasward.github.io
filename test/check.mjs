@@ -217,7 +217,7 @@ report('4', redirectProblems.length === 0, redirectProblems.join('; ') || '/#/pr
 const CV_ROUTES = ['cv', 'cv-longer', 'cv-max', 'cv-product-designer', 'cv-living-lab-hil'];
 // all the info block of a built cv may say: phone, street address and birth data only exist in .env.local and on the
 // dev server, so a line that is not listed here (or a missing block) fails
-const PUBLIC_INFO = ['Jonas Ward, Van den Bulcke', 'IR arch. MAS ETH', /^Swiss B-permit \(EU-citizen\), Belgian(, Brazilian)?$/, 'Zürich, Switzerland', 'jonas@jonasward.ch', 'jonasward.ch - link', 'github.com/jonasward - link', 'linkedin.com/in/wardjonas - link'];
+const PUBLIC_INFO = ['Jonas Ward, Van den Bulcke', 'IR arch. MAS ETH', /^Swiss C-permit \(EU-citizen\), Belgian(, Brazilian)?$/, 'Zürich, Switzerland', 'jonas@jonasward.ch', 'jonasward.ch - link', 'github.com/jonasward - link', 'linkedin.com/in/wardjonas - link'];
 // the same for the text of the pdf: no birth line (°place, date) and nothing shaped like a phone number
 const PRIVATE_IN_PDF = /^\s*°|\+\d\d \d\d \d{3}/m;
 const pdfDetails = [];
