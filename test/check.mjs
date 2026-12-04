@@ -215,6 +215,11 @@ report('4', redirectProblems.length === 0, redirectProblems.join('; ') || '/#/pr
 
 // --- criterion 5: a pdf per cv variant ---
 const CV_ROUTES = ['cv', 'cv-longer', 'cv-max', 'cv-product-designer', 'cv-living-lab-hil'];
+// all the info block of a built cv may say: phone, street address and birth data only exist in .env.local and on the
+// dev server, so a line that is not listed here (or a missing block) fails
+const PUBLIC_INFO = ['Jonas Ward, Van den Bulcke', 'IR arch. MAS ETH', /^Swiss B-permit \(EU-citizen\), Belgian(, Brazilian)?$/, 'Zürich, Switzerland', 'jonas@jonasward.ch', 'jonasward.ch - link', 'github.com/jonasward - link', 'linkedin.com/in/wardjonas - link'];
+// the same for the text of the pdf: no birth line (°place, date) and nothing shaped like a phone number
+const PRIVATE_IN_PDF = /^\s*°|\+\d\d \d\d \d{3}/m;
 const pdfDetails = [];
 let pdfOk = true;
 for (const cv of CV_ROUTES) {
@@ -233,10 +238,15 @@ for (const cv of CV_ROUTES) {
   const ownFooter = text.includes(`jonasward.ch/${cv}\n`) || text.trimEnd().endsWith(`jonasward.ch/${cv}`);
   const href = await visit(`${P}/${cv}/`, (page) => page.getAttribute('.cv-download', 'href'));
   const pdfResponse = await fetch(new URL(href, P));
-  const ok = a4 && hasText && ownFooter && href === `/${cv}/${cv}.pdf` && pdfResponse.ok;
+  const info = await visit(`${P}/${cv}/`, (page) => page.$$eval('#info .cv-regular', (lines) => lines.map((line) => line.textContent.trim())));
+  const publicOnly =
+    info.length === PUBLIC_INFO.length &&
+    PUBLIC_INFO.every((allowed, i) => (allowed instanceof RegExp ? allowed.test(info[i]) : allowed === info[i])) &&
+    !PRIVATE_IN_PDF.test(text);
+  const ok = a4 && hasText && ownFooter && publicOnly && href === `/${cv}/${cv}.pdf` && pdfResponse.ok;
   pdfOk &&= ok;
   pdfDetails.push(
-    `${cv}: ${boxes.length}p ${a4 ? 'A4' : `not A4 ${JSON.stringify(boxes)}`}${hasText ? '' : ', name/email missing'}${ownFooter ? '' : ', footer route wrong'}, href ${href} -> ${pdfResponse.status}`
+    `${cv}: ${boxes.length}p ${a4 ? 'A4' : `not A4 ${JSON.stringify(boxes)}`}${hasText ? '' : ', name/email missing'}${ownFooter ? '' : ', footer route wrong'}${publicOnly ? ', public info only' : `, info block (${info.length} lines) or pdf not the public one`}, href ${href} -> ${pdfResponse.status}`
   );
 }
 report('5', pdfOk, pdfDetails.join('; '));
