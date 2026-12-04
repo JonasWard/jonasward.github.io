@@ -14,7 +14,6 @@ export const CVContent: CVData = {
     titles: 'IR arch. MAS ETH',
     citizenship: ' Swiss B-permit (EU-citizen), Belgian, Brazilian',
     location: 'Zürich, Switzerland',
-    withBirth: true,
     email: 'jonas@jonasward.ch',
     website: ['https://jonasward.ch', 'jonasward.ch'],
     github: ['https://github.com/jonasward', 'github.com/jonasward'],

@@ -4,8 +4,6 @@ export type Info = {
   citizenship: string;
   /** the city: all the public cv says about where, the street address is private */
   location: string;
-  /** this cv also prints the birth data, when there is any */
-  withBirth?: boolean;
   titles: string;
   email: string;
   website: [string, string];
