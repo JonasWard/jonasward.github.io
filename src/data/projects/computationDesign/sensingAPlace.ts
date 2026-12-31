@@ -27,7 +27,7 @@ const APP = 'https://jonasward.github.io/babsrects/';
 
 // the svg-sdf settings the logo was rendered with, packed with densing; the svg itself is not part of the link
 const logoSettings =
-  'https://jonasward.github.io/svg-sdf/?s=J_AeAnMALuABg9PHqIACs6VX0b5vR-jo9P8gAHBYQPqwejv6OK2eh0xQgBSoY--nhjyolnV-hWuZD1--AChYcPEzKqJwcAAedmJEZ5JKHAy8ClGhPBU';
+  'https://jonasward.github.io/svg-sdf/?s=J_AeAnMALuABg9PHqIACs6VX0b5vR-jo9P8gAHBYQPqwejv6OK2eh0xQgAep68-mbp6glnV-hWuZD1--AChYcPEzKqJwcAAedmJEZ5IcKDG8ClGhPBU';
 
 const metaData: ProjectMetaData = {
   id,
