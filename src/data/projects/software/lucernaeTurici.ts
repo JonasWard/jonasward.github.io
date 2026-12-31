@@ -58,7 +58,7 @@ const view = (picture: ResponsivePicture, caption: string, lamp: keyof typeof LA
 
 // the svg-sdf settings the logo was rendered with, packed with densing; the svg itself is not part of the link
 const logoSettings =
-  'https://jonasward.github.io/svg-sdf/?s=J_AoAnMALuABg9PHqIACs6VX0b5vR-jo9P8gAHBYQPqwejv6OK2eh0xQgB_4q4-ka36IAHVqgeZZD1--AChYcPEzKqJgcAAePDZcZwr___-ldonEA1c';
+  'https://jonasward.github.io/svg-sdf/?s=J_AoAnMALuABg9PHqIACs6VX0b5vR-jo9P8gAHBYQPqwejv6OK2eh0xQgB_4q4-ka36IAHUtHkyX6DceAChYcPEzKqJgcAAePDZcZwr___-ldonEA1c';
 
 const metaData: ProjectMetaData = {
   id,
