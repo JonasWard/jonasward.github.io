@@ -8,61 +8,61 @@ import { Keywords } from '../../../types/keywords/keywords';
 import { ProjectContentType } from '../../../types/projectContent/projectContentType';
 import { Technologies } from 'src/types/keywords/technologies';
 
-import projectImage from './assets/lucernae-turici/lucernae-turici.jpg?responsive&hero';
-import lamp1 from './assets/lucernae-turici/lamp_1.jpg?responsive';
-import lamp2 from './assets/lucernae-turici/lamp_2.jpg?responsive';
-import lamp3 from './assets/lucernae-turici/lamp_3.jpg?responsive';
+import projectImage from './assets/lamp-configurator/lucernae-turici.jpg?responsive&hero';
+import lamp1 from './assets/lamp-configurator/lamp_1.jpg?responsive';
+import lamp2 from './assets/lamp-configurator/lamp_2.jpg?responsive';
+import lamp3 from './assets/lamp-configurator/lamp_3.jpg?responsive';
 
-import group1 from './assets/lucernae-turici/group_1.jpg?responsive';
-import group2 from './assets/lucernae-turici/group_2.jpg?responsive';
-import group3 from './assets/lucernae-turici/group_3.jpg?responsive';
-import group4 from './assets/lucernae-turici/group_4.jpg?responsive';
+import group1 from './assets/lamp-configurator/group_1.jpg?responsive';
+import group2 from './assets/lamp-configurator/group_2.jpg?responsive';
+import group3 from './assets/lamp-configurator/group_3.jpg?responsive';
+import group4 from './assets/lamp-configurator/group_4.jpg?responsive';
 
-import form3 from './assets/lucernae-turici/form_3.jpg?responsive';
-import form4 from './assets/lucernae-turici/form_4.jpg?responsive';
-import form5 from './assets/lucernae-turici/form_5.jpg?responsive';
-import form6 from './assets/lucernae-turici/form_6.jpg?responsive';
-import form7 from './assets/lucernae-turici/form_7.jpg?responsive';
-import form8 from './assets/lucernae-turici/form_8.jpg?responsive';
-import form9 from './assets/lucernae-turici/form_9.jpg?responsive';
-import form10 from './assets/lucernae-turici/form_10.jpg?responsive';
-import form11 from './assets/lucernae-turici/form_11.jpg?responsive';
-import form12 from './assets/lucernae-turici/form_12.jpg?responsive';
-import form13 from './assets/lucernae-turici/form_13.jpg?responsive';
-import form20 from './assets/lucernae-turici/form_20.jpg?responsive';
-import form21 from './assets/lucernae-turici/form_21.jpg?responsive';
-import form22 from './assets/lucernae-turici/form_22.jpg?responsive';
+import form3 from './assets/lamp-configurator/form_3.jpg?responsive';
+import form4 from './assets/lamp-configurator/form_4.jpg?responsive';
+import form5 from './assets/lamp-configurator/form_5.jpg?responsive';
+import form6 from './assets/lamp-configurator/form_6.jpg?responsive';
+import form7 from './assets/lamp-configurator/form_7.jpg?responsive';
+import form8 from './assets/lamp-configurator/form_8.jpg?responsive';
+import form9 from './assets/lamp-configurator/form_9.jpg?responsive';
+import form10 from './assets/lamp-configurator/form_10.jpg?responsive';
+import form11 from './assets/lamp-configurator/form_11.jpg?responsive';
+import form12 from './assets/lamp-configurator/form_12.jpg?responsive';
+import form13 from './assets/lamp-configurator/form_13.jpg?responsive';
+import form20 from './assets/lamp-configurator/form_20.jpg?responsive';
+import form21 from './assets/lamp-configurator/form_21.jpg?responsive';
+import form22 from './assets/lamp-configurator/form_22.jpg?responsive';
 
-import print1 from './assets/lucernae-turici/print_1.jpg?responsive';
-import print2 from './assets/lucernae-turici/print_2.jpg?responsive';
-import print4 from './assets/lucernae-turici/print_4.jpg?responsive';
-import print5 from './assets/lucernae-turici/print_5.jpg?responsive';
+import print1 from './assets/lamp-configurator/print_1.jpg?responsive';
+import print2 from './assets/lamp-configurator/print_2.jpg?responsive';
+import print4 from './assets/lamp-configurator/print_4.jpg?responsive';
+import print5 from './assets/lamp-configurator/print_5.jpg?responsive';
 
-import config1 from './assets/lucernae-turici/config_1.png?responsive';
-import config2 from './assets/lucernae-turici/config_2.png?responsive';
-import config3 from './assets/lucernae-turici/config_3.png?responsive';
-import config4 from './assets/lucernae-turici/config_4.png?responsive';
-import config5 from './assets/lucernae-turici/config_5.jpg?responsive';
-import config6 from './assets/lucernae-turici/config_6.png?responsive';
-import config7 from './assets/lucernae-turici/config_7.png?responsive';
-import config8 from './assets/lucernae-turici/config_8.png?responsive';
-import config9 from './assets/lucernae-turici/config_9.png?responsive';
-import config10 from './assets/lucernae-turici/config_10.png?responsive';
-import config11 from './assets/lucernae-turici/config_11.png?responsive';
-import config12 from './assets/lucernae-turici/config_12.png?responsive';
+import config1 from './assets/lamp-configurator/config_1.png?responsive';
+import config2 from './assets/lamp-configurator/config_2.png?responsive';
+import config3 from './assets/lamp-configurator/config_3.png?responsive';
+import config4 from './assets/lamp-configurator/config_4.png?responsive';
+import config5 from './assets/lamp-configurator/config_5.jpg?responsive';
+import config6 from './assets/lamp-configurator/config_6.png?responsive';
+import config7 from './assets/lamp-configurator/config_7.png?responsive';
+import config8 from './assets/lamp-configurator/config_8.png?responsive';
+import config9 from './assets/lamp-configurator/config_9.png?responsive';
+import config10 from './assets/lamp-configurator/config_10.png?responsive';
+import config11 from './assets/lamp-configurator/config_11.png?responsive';
+import config12 from './assets/lamp-configurator/config_12.png?responsive';
 
-import data1 from './assets/lucernae-turici/data_1.png?responsive';
-import data2 from './assets/lucernae-turici/data_2.png?responsive';
+import data1 from './assets/lamp-configurator/data_1.png?responsive';
+import data2 from './assets/lamp-configurator/data_2.png?responsive';
 
-import viewa from './assets/lucernae-turici/view_a.png?responsive';
-import viewb from './assets/lucernae-turici/view_b.png?responsive';
-import viewc from './assets/lucernae-turici/view_c.png?responsive';
+import viewa from './assets/lamp-configurator/view_a.png?responsive';
+import viewb from './assets/lamp-configurator/view_b.png?responsive';
+import viewc from './assets/lamp-configurator/view_c.png?responsive';
 
 const id = '2024-03';
 
 const metaData: ProjectMetaData = {
   id,
-  webstring: 'lucernae-turici',
+  webstring: 'lamp-configurator',
   name: 'Home Lamp Configurator',
   projectType: ProjectCategory.Software,
   description: 'POC and WIP lamp configurator',
@@ -80,7 +80,7 @@ const metaData: ProjectMetaData = {
   projectPartners: []
 };
 
-export const lucernaeTurici: ProjectData = {
+export const lampConfigurator: ProjectData = {
   id,
   metaData,
   projectImage: createTitleImage(projectImage, metaData.name, 'black-on-white'),

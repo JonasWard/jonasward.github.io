@@ -48,7 +48,7 @@ Notice: no subject where it is not needed, the stack is listed and not praised, 
 >
 > A POC with a visualisation has been implemented, but it isn\t yet able to deal with discontinuties in the parametric model.
 
-`software/lucernaeTurici.ts`
+`software/lampConfigurator.ts`
 
 > This project is the culmination of a whole bunch of preceding projects. A trajectory that started of with hand cut models had an intermediate stop at 2D CAD lasercut and 3D stl print files to reaching a first POC milestone in the beginning of 2024. A configurator for my life-long companion: Architectural Lamps.
 >
