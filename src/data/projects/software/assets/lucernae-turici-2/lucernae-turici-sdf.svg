@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- the two dark arches of the logo without the light one between them, so svg-sdf gets their outlines -->
+  <path fill="#1e1b2e" d="M32 3Q56 14 56 36V61H46V38Q46 22 32 14Q18 22 18 38V61H8V36Q8 14 32 3Z"/>
+  <path fill="#1e1b2e" d="M32 27Q38.5 32 38.5 42V61H25.5V42Q25.5 32 32 27Z"/>
+</svg>
