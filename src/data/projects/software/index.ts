@@ -20,4 +20,4 @@ export * from './screwFinder';
 export * from './stateToFunction2';
 export * from './vibedReusedTiled';export * from './gardenSpline';
 export * from './chociSurMesure';
-export * from './lucernaeTurici2';
+export * from './lucernaeTurici';

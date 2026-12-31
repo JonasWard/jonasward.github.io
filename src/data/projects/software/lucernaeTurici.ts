@@ -9,26 +9,26 @@ import { Keywords } from '../../../types/keywords/keywords';
 import { ProjectContentType } from '../../../types/projectContent/projectContentType';
 import { Technologies } from 'src/types/keywords/technologies';
 
-import logo from './assets/lucernae-turici-2/logo.webp?responsive&lossless';
-import logoCard from './assets/lucernae-turici-2/logo.webp?responsive&lossless&card';
+import logo from './assets/lucernae-turici/logo.webp?responsive&lossless';
+import logoCard from './assets/lucernae-turici/logo.webp?responsive&lossless&card';
 
-import hero from './assets/lucernae-turici-2/hero.webp?responsive&hero';
-import star from './assets/lucernae-turici-2/star.webp?responsive';
-import cylinder from './assets/lucernae-turici-2/cylinder.webp?responsive';
-import hex from './assets/lucernae-turici-2/hex.webp?responsive';
-import triangle from './assets/lucernae-turici-2/triangle.webp?responsive';
-import twist from './assets/lucernae-turici-2/twist.webp?responsive';
-import width from './assets/lucernae-turici-2/width.webp?responsive';
-import smooth from './assets/lucernae-turici-2/smooth.webp?responsive';
-import wireframe from './assets/lucernae-turici-2/wireframe.webp?responsive';
-import plain from './assets/lucernae-turici-2/plain.webp?responsive';
-import ribs from './assets/lucernae-turici-2/ribs.webp?responsive';
-import waves from './assets/lucernae-turici-2/waves.webp?responsive';
-import dimples from './assets/lucernae-turici-2/dimples.webp?responsive';
-import explore from './assets/lucernae-turici-2/explore.webp?responsive';
-import floorPlan from './assets/lucernae-turici-2/floor-plan.webp?responsive';
-import shade from './assets/lucernae-turici-2/shade.webp?responsive';
-import phone from './assets/lucernae-turici-2/phone.webp?responsive';
+import hero from './assets/lucernae-turici/hero.webp?responsive&hero';
+import star from './assets/lucernae-turici/star.webp?responsive';
+import cylinder from './assets/lucernae-turici/cylinder.webp?responsive';
+import hex from './assets/lucernae-turici/hex.webp?responsive';
+import triangle from './assets/lucernae-turici/triangle.webp?responsive';
+import twist from './assets/lucernae-turici/twist.webp?responsive';
+import width from './assets/lucernae-turici/width.webp?responsive';
+import smooth from './assets/lucernae-turici/smooth.webp?responsive';
+import wireframe from './assets/lucernae-turici/wireframe.webp?responsive';
+import plain from './assets/lucernae-turici/plain.webp?responsive';
+import ribs from './assets/lucernae-turici/ribs.webp?responsive';
+import waves from './assets/lucernae-turici/waves.webp?responsive';
+import dimples from './assets/lucernae-turici/dimples.webp?responsive';
+import explore from './assets/lucernae-turici/explore.webp?responsive';
+import floorPlan from './assets/lucernae-turici/floor-plan.webp?responsive';
+import shade from './assets/lucernae-turici/shade.webp?responsive';
+import phone from './assets/lucernae-turici/phone.webp?responsive';
 
 const id = '2026-12';
 
@@ -62,7 +62,7 @@ const logoSettings =
 
 const metaData: ProjectMetaData = {
   id,
-  webstring: 'lucernae-turici-2',
+  webstring: 'lucernae-turici',
   name: 'Lucernae Turici',
   projectType: ProjectCategory.Software,
   description: 'Building volumes and shades for 3D printed lamps',
@@ -81,7 +81,7 @@ const metaData: ProjectMetaData = {
   ]
 };
 
-export const lucernaeTurici2: ProjectData = {
+export const lucernaeTurici: ProjectData = {
   id,
   metaData,
   projectImage: createTitleImage(hero, metaData.name, 'black-on-white'),

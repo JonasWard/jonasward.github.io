@@ -99,7 +99,7 @@ export const lampConfigurator: ProjectData = {
         },
         {
           type: ProjectContentType.ExternalLink,
-          href: '#/project/lucernae-turici-2/',
+          href: '#/project/lucernae-turici/',
           alternativeName: 'Lucernae Turici'
         }
       ]

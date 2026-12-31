@@ -12,7 +12,7 @@ import { aMerryFXMesh } from '../art/aMerryFXMesh';
 import { svgSDF } from '../art/svgSDF';
 import { glslRayMarching } from './glsl-ray-marching';
 import { lucernaLecto } from './lucerna-lecto';
-import { lampConfigurator } from './lampConfigurator';
+import { lucernaeTurici } from './lucernaeTurici';
 import { paraSlimShady } from './paraSlimShady';
 
 import builderInspector from './assets/densing/builder-inspector.webp?responsive&lossless';
@@ -125,7 +125,7 @@ export const densing: ProjectData = {
       type: ProjectContentType.ImageGrid,
       images: [
         inUse(svgSDF, 'https://jonasward.github.io/svg-sdf/'),
-        inUse(lampConfigurator, 'https://jonasward.github.io/lucernae-turici/'),
+        inUse(lucernaeTurici, 'https://jonasward.github.io/lucernae-turici/'),
         inUse(lucernaLecto, 'https://jonasward.github.io/lucerna-lecto/'),
         inUse(glslRayMarching, 'https://jonasward.github.io/glsl-ray-marching/'),
         inUse(aMerryFXMesh, 'https://jonasward.github.io/a-merry-fx-mesh/'),
