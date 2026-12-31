@@ -90,9 +90,19 @@ export const lucernaeTurici: ProjectData = {
       'This project is the culmination of a whole bunch of preceding projects. A trajectory that started of with hand cut models had an intermediate stop at 2D CAD lasercut and 3D stl print files to reaching a first POC milestone in the beginning of 2024. A configurator for my life-long companion: Architectural Lamps.'
     ]),
     {
-      type: ProjectContentType.ExternalLink,
-      href: 'https://jonasward.github.io/lucernae-turici/',
-      alternativeName: 'GitHub Pages Deployment'
+      type: ProjectContentType.ExternalLinkList,
+      links: [
+        {
+          type: ProjectContentType.ExternalLink,
+          href: 'https://jonasward.github.io/lucernae-turici/',
+          alternativeName: 'GitHub Pages Deployment'
+        },
+        {
+          type: ProjectContentType.ExternalLink,
+          href: '#/project/lucernae-turici-2/',
+          alternativeName: 'Lucernae Turici'
+        }
+      ]
     },
     {
       type: ProjectContentType.ImageGrid,
