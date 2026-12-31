@@ -18,7 +18,7 @@ The existing texts are the source of truth, not this file. This file tells you w
 | Kind of project | Size | Read these first |
 | --- | --- | --- |
 | Small web toy, library, proof of concept | 1 to 4 sentences, fragments allowed | `art/svgSDF.ts`, `software/state-to-function.ts`, `software/densing.ts`, `art/aMerryFXMesh.ts` |
-| Software with a story behind it | 2 to 4 short paragraphs, optional heading per block | `software/urlSafeBitpacker.ts`, `software/lucernaeTurici.ts`, `software/digitaleAugen.ts` |
+| Software with a story behind it | 2 to 4 short paragraphs, optional heading per block | `software/urlSafeBitpacker.ts`, `software/lampConfigurator.ts`, `software/digitaleAugen.ts` |
 | Fabrication / computational design | 1 or 2 dense paragraphs | `computationDesign/smartBrick.ts`, `computationDesign/impactClay.ts`, `design/rrreefs.ts`, `computationDesign/roboticGlass.ts` |
 | Architecture / urbanism, competition, thesis | Short paragraphs spread between the images | `urbanism/napolitSotterana.ts`, `architecture/frituurFuturist.ts`, `architecture/livingOnTheEdge.ts`, `architecture/jokerweek.ts` |
 | Lamp of a building | One paragraph about the building, not about the lamp | `lamps/anitkabir.ts`, `lamps/boekentoren.ts`, `lamps/quadrato.ts` |

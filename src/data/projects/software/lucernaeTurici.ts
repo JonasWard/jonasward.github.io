@@ -3,165 +3,183 @@ import { ProjectContext } from '../../../types/keywords/projectContext';
 import { ProjectMetaData } from '../../../types/projectContent/projectMetaData';
 import { ProjectCategory } from '../../../types/keywords/categoryTypes';
 import { ProjectData } from '../../../types/projectContent/projectData';
+import { ResponsivePicture } from '../../../types/projectContent/projectImage';
 import { createImage, createText, createTitleImage } from '../../../utils/projectconstructor';
 import { Keywords } from '../../../types/keywords/keywords';
 import { ProjectContentType } from '../../../types/projectContent/projectContentType';
 import { Technologies } from 'src/types/keywords/technologies';
 
-import projectImage from './assets/lucernae-turici/lucernae-turici.jpg?responsive&hero';
-import lamp1 from './assets/lucernae-turici/lamp_1.jpg?responsive';
-import lamp2 from './assets/lucernae-turici/lamp_2.jpg?responsive';
-import lamp3 from './assets/lucernae-turici/lamp_3.jpg?responsive';
+import logo from './assets/lucernae-turici/logo.webp?responsive&lossless';
+import logoCard from './assets/lucernae-turici/logo.webp?responsive&lossless&card';
 
-import group1 from './assets/lucernae-turici/group_1.jpg?responsive';
-import group2 from './assets/lucernae-turici/group_2.jpg?responsive';
-import group3 from './assets/lucernae-turici/group_3.jpg?responsive';
-import group4 from './assets/lucernae-turici/group_4.jpg?responsive';
+import hero from './assets/lucernae-turici/hero.webp?responsive&hero';
+import star from './assets/lucernae-turici/star.webp?responsive';
+import cylinder from './assets/lucernae-turici/cylinder.webp?responsive';
+import hex from './assets/lucernae-turici/hex.webp?responsive';
+import triangle from './assets/lucernae-turici/triangle.webp?responsive';
+import twist from './assets/lucernae-turici/twist.webp?responsive';
+import width from './assets/lucernae-turici/width.webp?responsive';
+import smooth from './assets/lucernae-turici/smooth.webp?responsive';
+import wireframe from './assets/lucernae-turici/wireframe.webp?responsive';
+import plain from './assets/lucernae-turici/plain.webp?responsive';
+import ribs from './assets/lucernae-turici/ribs.webp?responsive';
+import waves from './assets/lucernae-turici/waves.webp?responsive';
+import dimples from './assets/lucernae-turici/dimples.webp?responsive';
+import explore from './assets/lucernae-turici/explore.webp?responsive';
+import floorPlan from './assets/lucernae-turici/floor-plan.webp?responsive';
+import shade from './assets/lucernae-turici/shade.webp?responsive';
+import phone from './assets/lucernae-turici/phone.webp?responsive';
 
-import form3 from './assets/lucernae-turici/form_3.jpg?responsive';
-import form4 from './assets/lucernae-turici/form_4.jpg?responsive';
-import form5 from './assets/lucernae-turici/form_5.jpg?responsive';
-import form6 from './assets/lucernae-turici/form_6.jpg?responsive';
-import form7 from './assets/lucernae-turici/form_7.jpg?responsive';
-import form8 from './assets/lucernae-turici/form_8.jpg?responsive';
-import form9 from './assets/lucernae-turici/form_9.jpg?responsive';
-import form10 from './assets/lucernae-turici/form_10.jpg?responsive';
-import form11 from './assets/lucernae-turici/form_11.jpg?responsive';
-import form12 from './assets/lucernae-turici/form_12.jpg?responsive';
-import form13 from './assets/lucernae-turici/form_13.jpg?responsive';
-import form20 from './assets/lucernae-turici/form_20.jpg?responsive';
-import form21 from './assets/lucernae-turici/form_21.jpg?responsive';
-import form22 from './assets/lucernae-turici/form_22.jpg?responsive';
+const id = '2026-12';
 
-import print1 from './assets/lucernae-turici/print_1.jpg?responsive';
-import print2 from './assets/lucernae-turici/print_2.jpg?responsive';
-import print4 from './assets/lucernae-turici/print_4.jpg?responsive';
-import print5 from './assets/lucernae-turici/print_5.jpg?responsive';
+const APP = 'https://jonasward.github.io/lucernae-turici/';
 
-import config1 from './assets/lucernae-turici/config_1.png?responsive';
-import config2 from './assets/lucernae-turici/config_2.png?responsive';
-import config3 from './assets/lucernae-turici/config_3.png?responsive';
-import config4 from './assets/lucernae-turici/config_4.png?responsive';
-import config5 from './assets/lucernae-turici/config_5.jpg?responsive';
-import config6 from './assets/lucernae-turici/config_6.png?responsive';
-import config7 from './assets/lucernae-turici/config_7.png?responsive';
-import config8 from './assets/lucernae-turici/config_8.png?responsive';
-import config9 from './assets/lucernae-turici/config_9.png?responsive';
-import config10 from './assets/lucernae-turici/config_10.png?responsive';
-import config11 from './assets/lucernae-turici/config_11.png?responsive';
-import config12 from './assets/lucernae-turici/config_12.png?responsive';
+// the whole lamp lives in ?lamp=, the camera and the open panel are not part of it
+const LAMP = {
+  hero: 'BXQWWW8whglCkYdCAAUZQsljkAKYWgpQo',
+  star: 'BW8eee9aAVRGEsZGQyEBgoyAKUKA',
+  cylinder: 'BSePPPhQeIxGFGshkIABRkAUoU',
+  hex: 'BXQaaa8wpAlCjIVCAAUZAFKFA',
+  triangle: 'BW8aaa8iRClCjIVCAAUZAFKFA',
+  twist: 'BXQYYY9aAVRGEsZHg6EAAoyFMRgUoU',
+  width: 'BXQYYY9aAVRGEsZHg6EAAoyhhGF4AApQo',
+  smooth: 'BXQYYY9aAVRGEsZHg6EAAoyhhGF4AUxGCihQ',
+  plain: 'BU8aabCg8RiMKNZDIQACjKFkYVAAJSiKUKA',
+  ribs: 'BU8aabCg8RiMKNZDIQACjKFkYVAARSiKpUoU',
+  waves: 'BU8aabCg8RiMKNZDIQACjKFkYVAAZSiEhapQo',
+  dimples: 'BU8aabCg8RiMKNZDIQACjKFkYVAAhSiFmWpQo',
+  explore: 'BAA1IyMjIyALuDIyMg'
+};
 
-import data1 from './assets/lucernae-turici/data_1.png?responsive';
-import data2 from './assets/lucernae-turici/data_2.png?responsive';
+const view = (picture: ResponsivePicture, caption: string, lamp: keyof typeof LAMP) => ({
+  ...createImage(picture, caption),
+  link: { href: `${APP}?lamp=${LAMP[lamp]}`, title: 'Open this lamp in the configurator' }
+});
 
-import viewa from './assets/lucernae-turici/view_a.png?responsive';
-import viewb from './assets/lucernae-turici/view_b.png?responsive';
-import viewc from './assets/lucernae-turici/view_c.png?responsive';
-
-const id = '2024-03';
+// the svg-sdf settings the logo was rendered with, packed with densing; the svg itself is not part of the link
+const logoSettings =
+  'https://jonasward.github.io/svg-sdf/?s=J_AoAnMALuABg9PHqIACs6VX0b5vR-jo9P8gAHBYQPqwejv6OK2eh0xQgB_4q4-ka36IAHUtHkyX6DceAChYcPEzKqJgcAAePDZcZwr___-ldonEA1c';
 
 const metaData: ProjectMetaData = {
   id,
   webstring: 'lucernae-turici',
-  name: 'Home Lamp Configurator',
+  name: 'Lucernae Turici',
   projectType: ProjectCategory.Software,
-  description: 'POC and WIP lamp configurator',
-  keyImage: undefined,
-  projectContext: ProjectContext.Professional,
+  description: 'Building volumes and shades for 3D printed lamps',
+  keyImage: logoCard,
+  projectContext: ProjectContext.Personal,
   projectPartnerContext: ProjectPartnerContext.Solo,
   keywords: [
+    Keywords.Frontend,
     Keywords.ThreeDPrinting,
-    Keywords.Product,
     Keywords.Lamps,
-    Keywords.ThreeDPrinting,
-    Technologies.BabylonJS,
+    Keywords.Geometry,
+    Keywords.Architecture,
+    Technologies.TypeScript,
+    Technologies.ReactThreeFiber,
     Technologies.Densing
-  ],
-  projectPartners: []
+  ]
 };
 
 export const lucernaeTurici: ProjectData = {
   id,
   metaData,
-  projectImage: createTitleImage(projectImage, metaData.name, 'black-on-white'),
+  projectImage: createTitleImage(hero, metaData.name, 'black-on-white'),
   projectContent: [
+    createText(
+      2,
+      [
+        'Lucernae Turici',
+        'A lamp drawn as a building: a floor plan, a number of storeys and arches in the walls. The geometry itself is rather simple, every cell is an extruded prism that gets hollowed out. The complex part is the topology, namely which cells share a wall and which walls end up on the outside, as the whole has to stay one closed volume that can be 3D printed.'
+      ],
+      'Second iteration of the Home Lamp Configurator, which started as an entry for the AEC Hackathon 2024 in Zürich. The geometry was rewritten, BabylonJS made place for React Three Fiber and the lamps can now get a shade. Links from the first version still work.',
+      'Entire state stored in the url, packed with densing! Lamp and shade are exported separately as STL, and with a phone the lamp can be placed on your own table in AR. Though not everything that can be configured is a good idea to print, the app warns when a lamp gets too large for most printers or when its walls get too thin.'
+    ),
+    {
+      type: ProjectContentType.ExternalLinkList,
+      links: [
+        {
+          type: ProjectContentType.ExternalLink,
+          href: APP,
+          alternativeName: 'GitHub Pages Deployment'
+        },
+        {
+          type: ProjectContentType.ExternalLink,
+          href: 'https://github.com/JonasWard/lucernae-turici',
+          alternativeName: 'github'
+        },
+        {
+          type: ProjectContentType.ExternalLink,
+          href: '#/project/lamp-configurator/',
+          alternativeName: 'Home Lamp Configurator'
+        },
+        {
+          type: ProjectContentType.ExternalLink,
+          href: '#/project/densing/',
+          alternativeName: 'Densing'
+        },
+        {
+          type: ProjectContentType.ExternalLink,
+          href: '#/project/sdf-svg/',
+          alternativeName: 'SVG SDF'
+        }
+      ]
+    },
+    {
+      ...createImage(logo, 'Logo rendered with SVG SDF © J.W.'),
+      link: { href: logoSettings, title: 'Open these settings in the playground' }
+    },
     createText(1, [
-      'Lamp Configurator',
-      'This project is the culmination of a whole bunch of preceding projects. A trajectory that started of with hand cut models had an intermediate stop at 2D CAD lasercut and 3D stl print files to reaching a first POC milestone in the beginning of 2024. A configurator for my life-long companion: Architectural Lamps.'
-    ]),
-    {
-      type: ProjectContentType.ExternalLink,
-      href: 'https://jonasward.github.io/lucernae-turici/',
-      alternativeName: 'GitHub Pages Deployment'
-    },
-    {
-      type: ProjectContentType.ImageGrid,
-      images: [projectImage, lamp1, lamp2, lamp3].map((i) => createImage(i, '© J.W.'))
-    },
-
-    createText(1, [
-      'Initial Geometry Experiments',
-      'The lamp geometries consist of two main components: the architectural geometry and the shade. The architectural geometry is defined by three base parameters: the footprint, which includes the cell count and shape; the heights, which refer to the geometry of the cell grid; and the profile of the roof, which can vary from flat to elliptical, gothic arch, nested arch, and more. The shade, on the other hand, utilizes a signed distance field to achieve its design.'
-    ]),
-    {
-      type: ProjectContentType.ImageGrid,
-      images: [group1, group2].map((i) => createImage(i, '© J.W.'))
-    },
-    {
-      type: ProjectContentType.ImageGrid,
-      images: [form3, form4, form5, form6].map((i) => createImage(i, '© J.W.'))
-    },
-    createText(1, [
-      'Post Processing',
-      'As the process started to come along I decided to also try to see how far I could push the deformation of the geometries. Right now one can twist and scale the geoemtries along its z-axis'
-    ]),
-    {
-      type: ProjectContentType.ImageGrid,
-      images: [group3, group4].map((i) => createImage(i, '© J.W.'))
-    },
-    {
-      type: ProjectContentType.ImageGrid,
-      images: [form7, form8, form9, form10, form11, form12, form13, form20, form21, form22].map((i) =>
-        createImage(i, '© J.W.')
-      )
-    },
-    createText(1, [
-      'Visualisation',
-      'The whole geometry is rendered in the browser with the help of BabylonJS and a variable paramteric model (using my url-safe-bitpacking library).'
+      'Building Volume',
+      'The cells of the floor plan are repeated on every storey. In a grid only the ones close to the facade are kept, which leaves a courtyard for the light.'
     ]),
     {
       type: ProjectContentType.ImageGrid,
       images: [
-        config1,
-        config2,
-        config3,
-        config4,
-        config5,
-        config6,
-        config7,
-        config8,
-        config9,
-        config10,
-        config11,
-        config12
-      ].map((i) => createImage(i, '© J.W.'))
+        view(star, 'Star', 'star'),
+        view(cylinder, 'Cylinder', 'cylinder'),
+        view(hex, 'Hexagon grid', 'hex'),
+        view(triangle, 'Triangle grid', 'triangle')
+      ]
     },
-    createText(
-      1,
-      'To be sure the geometries are geometrically sound, I heavily constrain the topology of the geometries. All the cells in the end ar extruded prismas which are hollowed out. This makes it so that it is virtually impossible to have geometric inconsistenties'
-    ),
-
+    createText(1, [
+      'Width, Twist and Smoothing',
+      'These deform the building, but which cells and openings connect stays the same. All four are the same plan with the same eight storeys.'
+    ]),
     {
       type: ProjectContentType.ImageGrid,
-      images: [viewa, viewb, viewc].map((i) => createImage(i, '© J.W.'))
+      images: [
+        view(twist, 'Twist', 'twist'),
+        view(width, 'Width', 'width'),
+        view(smooth, 'Both, with a smooth outline', 'smooth'),
+        view(wireframe, 'Wireframe', 'smooth')
+      ]
     },
+    createText(1, [
+      'Shade',
+      'A second skin that follows the outline of the building at a distance, between 0.4 and 3 mm thick. It stands on the base and is printed on its own.'
+    ]),
     {
       type: ProjectContentType.ImageGrid,
-      images: [print1, print2, print4, print5].map((i) => createImage(i, '© J.W.'))
+      images: [
+        view(plain, 'Plain', 'plain'),
+        view(ribs, 'Ribs', 'ribs'),
+        view(waves, 'Spiral waves', 'waves'),
+        view(dimples, 'Bumps', 'dimples')
+      ]
     },
+    createText(1, [
+      'Configurator',
+      'Either explore a loop of lamps with a single slider, or edit every value by hand.'
+    ]),
     {
       type: ProjectContentType.ImageGrid,
-      images: [data1, data2].map((i) => createImage(i, '© J.W.'))
+      images: [
+        view(explore, 'Explore', 'explore'),
+        view(floorPlan, 'Floor plan by hand', 'hero'),
+        view(shade, 'Shade by hand', 'waves'),
+        view(phone, 'On a phone', 'explore')
+      ]
     }
   ]
 };
